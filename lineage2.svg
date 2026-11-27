@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="515pt" height="1700pt" viewBox="0.00 0.00 515.00 1700.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1696)">
+<title>IngbretsonFamilyTree</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-1696 511.07,-1696 511.07,4 -4,4"/>
+<!-- Paul Ingbretson -->
+<g id="node1" class="node">
+<title>Paul Ingbretson</title>
+<polygon fill="lightcoral" stroke="black" stroke-width="3" points="330.17,-36 253.7,-36 253.7,0 330.17,0 330.17,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="291.93" y="-20.4" font-family="Helvetica,sans-Serif" font-size="8.00">Paul Ingbretson</text>
+<text xml:space="preserve" text-anchor="middle" x="291.93" y="-10.8" font-family="Helvetica,sans-Serif" font-size="8.00">American 1949–</text>
+</g>
+<!-- R. H. Ives Gammell -->
+<g id="node2" class="node">
+<title>R. H. Ives Gammell</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="339.07,-108 244.8,-108 244.8,-72 339.07,-72 339.07,-108"/>
+<text xml:space="preserve" text-anchor="middle" x="291.93" y="-92.4" font-family="Helvetica,sans-Serif" font-size="8.00">R. H. Ives Gammell</text>
+<text xml:space="preserve" text-anchor="middle" x="291.93" y="-82.8" font-family="Helvetica,sans-Serif" font-size="8.00">American 1893–1981</text>
+</g>
+<!-- Paul Ingbretson&#45;&gt;R. H. Ives Gammell -->
+<g id="edge1" class="edge">
+<title>Paul Ingbretson-&gt;R. H. Ives Gammell</title>
+<path fill="none" stroke="#7f7f7f" d="M291.93,-37.39C291.93,-44.28 291.93,-52.28 291.93,-59.9"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="291.93,-69.75 287.43,-59.75 291.93,-65.97 291.93,-59.75 291.93,-59.75 291.93,-59.75 291.93,-65.97 296.43,-59.75 291.93,-69.75"/>
+</g>
+<!-- William McGregor Paxton -->
+<g id="node3" class="node">
+<title>William McGregor Paxton</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="171.28,-180 64.59,-180 64.59,-144 171.28,-144 171.28,-180"/>
+<text xml:space="preserve" text-anchor="middle" x="117.93" y="-164.4" font-family="Helvetica,sans-Serif" font-size="8.00">William McGregor Paxton</text>
+<text xml:space="preserve" text-anchor="middle" x="117.93" y="-154.8" font-family="Helvetica,sans-Serif" font-size="8.00">American 1869–1941</text>
+</g>
+<!-- R. H. Ives Gammell&#45;&gt;William McGregor Paxton -->
+<g id="edge2" class="edge">
+<title>R. H. Ives Gammell-&gt;William McGregor Paxton</title>
+<path fill="none" stroke="#7f7f7f" d="M246.22,-109.39C224.03,-118.32 197.17,-129.12 173.78,-138.53"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="164.78,-142.15 172.37,-134.25 168.29,-140.74 174.05,-138.42 174.05,-138.42 174.05,-138.42 168.29,-140.74 175.73,-142.6 164.78,-142.15"/>
+</g>
+<!-- Frank Benson -->
+<g id="node11" class="node">
+<title>Frank Benson</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="283.07,-180 188.8,-180 188.8,-144 283.07,-144 283.07,-180"/>
+<text xml:space="preserve" text-anchor="middle" x="235.93" y="-164.4" font-family="Helvetica,sans-Serif" font-size="8.00">Frank Benson</text>
+<text xml:space="preserve" text-anchor="middle" x="235.93" y="-154.8" font-family="Helvetica,sans-Serif" font-size="8.00">American 1862–1951</text>
+</g>
+<!-- R. H. Ives Gammell&#45;&gt;Frank Benson -->
+<g id="edge3" class="edge">
+<title>R. H. Ives Gammell-&gt;Frank Benson</title>
+<path fill="none" stroke="#7f7f7f" d="M277.22,-109.39C271.13,-117.01 263.94,-125.99 257.29,-134.31"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="251.12,-142.02 253.85,-131.4 253.48,-139.07 257.36,-134.21 257.36,-134.21 257.36,-134.21 253.48,-139.07 260.88,-137.02 251.12,-142.02"/>
+</g>
+<!-- Philip Hale -->
+<g id="node12" class="node">
+<title>Philip Hale</title>
+<polygon fill="lightyellow" stroke="black" points="395.07,-180 300.8,-180 300.8,-144 395.07,-144 395.07,-180"/>
+<text xml:space="preserve" text-anchor="middle" x="347.93" y="-164.4" font-family="Helvetica,sans-Serif" font-size="8.00">Philip Hale</text>
+<text xml:space="preserve" text-anchor="middle" x="347.93" y="-154.8" font-family="Helvetica,sans-Serif" font-size="8.00">American 1865–1931</text>
+</g>
+<!-- R. H. Ives Gammell&#45;&gt;Philip Hale -->
+<g id="edge4" class="edge">
+<title>R. H. Ives Gammell-&gt;Philip Hale</title>
+<path fill="none" stroke="#7f7f7f" d="M306.65,-109.39C313,-117.33 320.53,-126.75 327.42,-135.35"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="333.52,-142.98 323.76,-137.98 331.16,-140.03 327.27,-135.17 327.27,-135.17 327.27,-135.17 331.16,-140.03 330.79,-132.36 333.52,-142.98"/>
+</g>
+<!-- Edmund Tarbell -->
+<g id="node13" class="node">
+<title>Edmund Tarbell</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="507.07,-180 412.8,-180 412.8,-144 507.07,-144 507.07,-180"/>
+<text xml:space="preserve" text-anchor="middle" x="459.93" y="-164.4" font-family="Helvetica,sans-Serif" font-size="8.00">Edmund Tarbell</text>
+<text xml:space="preserve" text-anchor="middle" x="459.93" y="-154.8" font-family="Helvetica,sans-Serif" font-size="8.00">American 1862–1938</text>
+</g>
+<!-- R. H. Ives Gammell&#45;&gt;Edmund Tarbell -->
+<g id="edge5" class="edge">
+<title>R. H. Ives Gammell-&gt;Edmund Tarbell</title>
+<path fill="none" stroke="#7f7f7f" d="M336.07,-109.39C357.4,-118.28 383.2,-129.03 405.71,-138.41"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="414.67,-142.14 403.71,-142.45 411.18,-140.69 405.44,-138.29 405.44,-138.29 405.44,-138.29 411.18,-140.69 407.17,-134.14 414.67,-142.14"/>
+</g>
+<!-- Dennis Miller Bunker -->
+<g id="node4" class="node">
+<title>Dennis Miller Bunker</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="128.07,-252 33.8,-252 33.8,-216 128.07,-216 128.07,-252"/>
+<text xml:space="preserve" text-anchor="middle" x="80.93" y="-236.4" font-family="Helvetica,sans-Serif" font-size="8.00">Dennis Miller Bunker</text>
+<text xml:space="preserve" text-anchor="middle" x="80.93" y="-226.8" font-family="Helvetica,sans-Serif" font-size="8.00">American 1861–1890</text>
+</g>
+<!-- William McGregor Paxton&#45;&gt;Dennis Miller Bunker -->
+<g id="edge7" class="edge">
+<title>William McGregor Paxton-&gt;Dennis Miller Bunker</title>
+<path fill="none" stroke="#7f7f7f" d="M108.21,-181.39C104.36,-188.68 99.84,-197.23 95.61,-205.24"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="91.03,-213.9 91.73,-202.95 92.8,-210.55 95.7,-205.06 95.7,-205.06 95.7,-205.06 92.8,-210.55 99.68,-207.16 91.03,-213.9"/>
+</g>
+<!-- Jean&#45;Léon Gérôme -->
+<g id="node5" class="node">
+<title>Jean-Léon Gérôme</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="160.62,-324 75.24,-324 75.24,-288 160.62,-288 160.62,-324"/>
+<text xml:space="preserve" text-anchor="middle" x="117.93" y="-308.4" font-family="Helvetica,sans-Serif" font-size="8.00">Jean-Léon Gérôme</text>
+<text xml:space="preserve" text-anchor="middle" x="117.93" y="-298.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1824–1904</text>
+</g>
+<!-- William McGregor Paxton&#45;&gt;Jean&#45;Léon Gérôme -->
+<g id="edge6" class="edge">
+<title>William McGregor Paxton-&gt;Jean-Léon Gérôme</title>
+<path fill="none" stroke="#7f7f7f" d="M126.22,-181.22C130.34,-191.25 134.86,-204.06 136.93,-216 139.67,-231.76 139.67,-236.24 136.93,-252 135.52,-260.12 132.98,-268.63 130.21,-276.41"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="126.66,-285.65 126.04,-274.7 128.02,-282.12 130.24,-276.31 130.24,-276.31 130.24,-276.31 128.02,-282.12 134.45,-277.92 126.66,-285.65"/>
+</g>
+<!-- Dennis Miller Bunker&#45;&gt;Jean&#45;Léon Gérôme -->
+<g id="edge8" class="edge">
+<title>Dennis Miller Bunker-&gt;Jean-Léon Gérôme</title>
+<path fill="none" stroke="#7f7f7f" d="M90.65,-253.39C94.51,-260.68 99.02,-269.23 103.26,-277.24"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="107.84,-285.9 99.18,-279.16 106.07,-282.55 103.16,-277.06 103.16,-277.06 103.16,-277.06 106.07,-282.55 107.14,-274.95 107.84,-285.9"/>
+</g>
+<!-- Paul Delaroche -->
+<g id="node6" class="node">
+<title>Paul Delaroche</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="160.62,-396 75.24,-396 75.24,-360 160.62,-360 160.62,-396"/>
+<text xml:space="preserve" text-anchor="middle" x="117.93" y="-380.4" font-family="Helvetica,sans-Serif" font-size="8.00">Paul Delaroche</text>
+<text xml:space="preserve" text-anchor="middle" x="117.93" y="-370.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1797–1856</text>
+</g>
+<!-- Jean&#45;Léon Gérôme&#45;&gt;Paul Delaroche -->
+<g id="edge9" class="edge">
+<title>Jean-Léon Gérôme-&gt;Paul Delaroche</title>
+<path fill="none" stroke="#7f7f7f" d="M117.93,-325.39C117.93,-332.28 117.93,-340.28 117.93,-347.9"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="117.93,-357.75 113.43,-347.75 117.93,-353.97 117.93,-347.75 117.93,-347.75 117.93,-347.75 117.93,-353.97 122.43,-347.75 117.93,-357.75"/>
+</g>
+<!-- Antoine&#45;Jean Gros -->
+<g id="node7" class="node">
+<title>Antoine-Jean Gros</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="107.62,-468 22.24,-468 22.24,-432 107.62,-432 107.62,-468"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-452.4" font-family="Helvetica,sans-Serif" font-size="8.00">Antoine-Jean Gros</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-442.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1771–1835</text>
+</g>
+<!-- Paul Delaroche&#45;&gt;Antoine&#45;Jean Gros -->
+<g id="edge10" class="edge">
+<title>Paul Delaroche-&gt;Antoine-Jean Gros</title>
+<path fill="none" stroke="#7f7f7f" d="M104.01,-397.39C98.3,-404.93 91.59,-413.8 85.35,-422.04"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="79.32,-430 81.77,-419.31 81.6,-426.99 85.35,-422.03 85.35,-422.03 85.35,-422.03 81.6,-426.99 88.94,-424.75 79.32,-430"/>
+</g>
+<!-- Louis Étienne Watelet -->
+<g id="node14" class="node">
+<title>Louis Étienne Watelet</title>
+<polygon fill="lightyellow" stroke="black" points="218.4,-468 125.47,-468 125.47,-432 218.4,-432 218.4,-468"/>
+<text xml:space="preserve" text-anchor="middle" x="171.93" y="-452.4" font-family="Helvetica,sans-Serif" font-size="8.00">Louis Étienne Watelet</text>
+<text xml:space="preserve" text-anchor="middle" x="171.93" y="-442.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1780–1866</text>
+</g>
+<!-- Paul Delaroche&#45;&gt;Louis Étienne Watelet -->
+<g id="edge11" class="edge">
+<title>Paul Delaroche-&gt;Louis Étienne Watelet</title>
+<path fill="none" stroke="#7f7f7f" d="M132.12,-397.39C138.18,-405.25 145.36,-414.55 151.94,-423.08"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="158.02,-430.97 148.35,-425.8 155.71,-427.97 151.91,-423.05 151.91,-423.05 151.91,-423.05 155.71,-427.97 155.48,-420.3 158.02,-430.97"/>
+</g>
+<!-- Jacques&#45;Louis David -->
+<g id="node8" class="node">
+<title>Jacques-Louis David</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="110.06,-540 19.8,-540 19.8,-504 110.06,-504 110.06,-540"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-524.4" font-family="Helvetica,sans-Serif" font-size="8.00">Jacques-Louis David</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-514.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1748–1825</text>
+</g>
+<!-- Antoine&#45;Jean Gros&#45;&gt;Jacques&#45;Louis David -->
+<g id="edge12" class="edge">
+<title>Antoine-Jean Gros-&gt;Jacques-Louis David</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-469.39C64.93,-476.28 64.93,-484.28 64.93,-491.9"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-501.75 60.43,-491.75 64.93,-497.97 64.93,-491.75 64.93,-491.75 64.93,-491.75 64.93,-497.97 69.43,-491.75 64.93,-501.75"/>
+</g>
+<!-- Joseph&#45;Marie Vien -->
+<g id="node9" class="node">
+<title>Joseph-Marie Vien</title>
+<polygon fill="lightblue" stroke="black" points="107.62,-612 22.24,-612 22.24,-576 107.62,-576 107.62,-612"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-596.4" font-family="Helvetica,sans-Serif" font-size="8.00">Joseph-Marie Vien</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-586.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1716–1809</text>
+</g>
+<!-- Jacques&#45;Louis David&#45;&gt;Joseph&#45;Marie Vien -->
+<g id="edge13" class="edge">
+<title>Jacques-Louis David-&gt;Joseph-Marie Vien</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-541.39C64.93,-548.58 64.93,-556.98 64.93,-564.89"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-574.71 60.43,-564.71 64.93,-570.93 64.93,-564.71 64.93,-564.71 64.93,-564.71 64.93,-570.93 69.43,-564.71 64.93,-574.71"/>
+</g>
+<!-- Charles&#45;Joseph Natoire -->
+<g id="node10" class="node">
+<title>Charles-Joseph Natoire</title>
+<polygon fill="lightblue" stroke="black" points="114.95,-684 14.91,-684 14.91,-648 114.95,-648 114.95,-684"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-668.4" font-family="Helvetica,sans-Serif" font-size="8.00">Charles-Joseph Natoire</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-658.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1700–1777</text>
+</g>
+<!-- Joseph&#45;Marie Vien&#45;&gt;Charles&#45;Joseph Natoire -->
+<g id="edge14" class="edge">
+<title>Joseph-Marie Vien-&gt;Charles-Joseph Natoire</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-612.3C64.93,-619.68 64.93,-628.48 64.93,-636.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-646.68 60.43,-636.68 64.93,-642.9 64.93,-636.68 64.93,-636.68 64.93,-636.68 64.93,-642.9 69.43,-636.68 64.93,-646.68"/>
+</g>
+<!-- François Lemoyne -->
+<g id="node15" class="node">
+<title>François Lemoyne</title>
+<polygon fill="lightblue" stroke="black" points="107.62,-756 22.24,-756 22.24,-720 107.62,-720 107.62,-756"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-740.4" font-family="Helvetica,sans-Serif" font-size="8.00">François Lemoyne</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-730.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1688–1737</text>
+</g>
+<!-- Charles&#45;Joseph Natoire&#45;&gt;François Lemoyne -->
+<g id="edge15" class="edge">
+<title>Charles-Joseph Natoire-&gt;François Lemoyne</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-684.3C64.93,-691.68 64.93,-700.48 64.93,-708.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-718.68 60.43,-708.68 64.93,-714.9 64.93,-708.68 64.93,-708.68 64.93,-708.68 64.93,-714.9 69.43,-708.68 64.93,-718.68"/>
+</g>
+<!-- Louis Galloche -->
+<g id="node16" class="node">
+<title>Louis Galloche</title>
+<polygon fill="lightblue" stroke="black" points="107.62,-828 22.24,-828 22.24,-792 107.62,-792 107.62,-828"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-812.4" font-family="Helvetica,sans-Serif" font-size="8.00">Louis Galloche</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-802.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1670–1761</text>
+</g>
+<!-- François Lemoyne&#45;&gt;Louis Galloche -->
+<g id="edge16" class="edge">
+<title>François Lemoyne-&gt;Louis Galloche</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-756.3C64.93,-763.68 64.93,-772.48 64.93,-780.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-790.68 60.43,-780.68 64.93,-786.9 64.93,-780.68 64.93,-780.68 64.93,-780.68 64.93,-786.9 69.43,-780.68 64.93,-790.68"/>
+</g>
+<!-- Louis de Boullogne the Younger -->
+<g id="node17" class="node">
+<title>Louis de Boullogne the Younger</title>
+<polygon fill="lightblue" stroke="black" points="129.87,-900 0,-900 0,-864 129.87,-864 129.87,-900"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-884.4" font-family="Helvetica,sans-Serif" font-size="8.00">Louis de Boullogne the Younger</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-874.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1654–1733</text>
+</g>
+<!-- Louis Galloche&#45;&gt;Louis de Boullogne the Younger -->
+<g id="edge17" class="edge">
+<title>Louis Galloche-&gt;Louis de Boullogne the Younger</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-828.3C64.93,-835.68 64.93,-844.48 64.93,-852.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-862.68 60.43,-852.68 64.93,-858.9 64.93,-852.68 64.93,-852.68 64.93,-852.68 64.93,-858.9 69.43,-852.68 64.93,-862.68"/>
+</g>
+<!-- Louis de Boullogne the Elder -->
+<g id="node18" class="node">
+<title>Louis de Boullogne the Elder</title>
+<polygon fill="lightblue" stroke="black" points="124.08,-972 5.79,-972 5.79,-936 124.08,-936 124.08,-972"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-956.4" font-family="Helvetica,sans-Serif" font-size="8.00">Louis de Boullogne the Elder</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-946.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1609–1674</text>
+</g>
+<!-- Louis de Boullogne the Younger&#45;&gt;Louis de Boullogne the Elder -->
+<g id="edge18" class="edge">
+<title>Louis de Boullogne the Younger-&gt;Louis de Boullogne the Elder</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-900.3C64.93,-907.68 64.93,-916.48 64.93,-924.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-934.68 60.43,-924.68 64.93,-930.9 64.93,-924.68 64.93,-924.68 64.93,-924.68 64.93,-930.9 69.43,-924.68 64.93,-934.68"/>
+</g>
+<!-- Jacques Blanchard -->
+<g id="node19" class="node">
+<title>Jacques Blanchard</title>
+<polygon fill="lightblue" stroke="black" points="107.62,-1044 22.24,-1044 22.24,-1008 107.62,-1008 107.62,-1044"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1028.4" font-family="Helvetica,sans-Serif" font-size="8.00">Jacques Blanchard</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1018.8" font-family="Helvetica,sans-Serif" font-size="8.00">French 1600–1638</text>
+</g>
+<!-- Louis de Boullogne the Elder&#45;&gt;Jacques Blanchard -->
+<g id="edge19" class="edge">
+<title>Louis de Boullogne the Elder-&gt;Jacques Blanchard</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-972.3C64.93,-979.68 64.93,-988.48 64.93,-996.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1006.68 60.43,-996.68 64.93,-1002.9 64.93,-996.68 64.93,-996.68 64.93,-996.68 64.93,-1002.9 69.43,-996.68 64.93,-1006.68"/>
+</g>
+<!-- Nicolas Baullery -->
+<g id="node20" class="node">
+<title>Nicolas Baullery</title>
+<polygon fill="lightblue" stroke="black" points="111.85,-1116 18.02,-1116 18.02,-1080 111.85,-1080 111.85,-1116"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1100.4" font-family="Helvetica,sans-Serif" font-size="8.00">Nicolas Baullery</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1090.8" font-family="Helvetica,sans-Serif" font-size="8.00">French c. 1560–1630</text>
+</g>
+<!-- Jacques Blanchard&#45;&gt;Nicolas Baullery -->
+<g id="edge20" class="edge">
+<title>Jacques Blanchard-&gt;Nicolas Baullery</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1044.3C64.93,-1051.68 64.93,-1060.48 64.93,-1068.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1078.68 60.43,-1068.68 64.93,-1074.9 64.93,-1068.68 64.93,-1068.68 64.93,-1068.68 64.93,-1074.9 69.43,-1068.68 64.93,-1078.68"/>
+</g>
+<!-- Jérôme Baullery -->
+<g id="node21" class="node">
+<title>Jérôme Baullery</title>
+<polygon fill="lightblue" stroke="black" points="111.85,-1188 18.02,-1188 18.02,-1152 111.85,-1152 111.85,-1188"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1172.4" font-family="Helvetica,sans-Serif" font-size="8.00">Jérôme Baullery</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1162.8" font-family="Helvetica,sans-Serif" font-size="8.00">French c. 1532–1598</text>
+</g>
+<!-- Nicolas Baullery&#45;&gt;Jérôme Baullery -->
+<g id="edge21" class="edge">
+<title>Nicolas Baullery-&gt;Jérôme Baullery</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1116.3C64.93,-1123.68 64.93,-1132.48 64.93,-1140.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1150.68 60.43,-1140.68 64.93,-1146.9 64.93,-1140.68 64.93,-1140.68 64.93,-1140.68 64.93,-1146.9 69.43,-1140.68 64.93,-1150.68"/>
+</g>
+<!-- Michel Rochetel -->
+<g id="node22" class="node">
+<title>Michel Rochetel</title>
+<polygon fill="lightblue" stroke="black" points="125.41,-1260 4.46,-1260 4.46,-1224 125.41,-1224 125.41,-1260"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1244.4" font-family="Helvetica,sans-Serif" font-size="8.00">Michel Rochetel</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1234.8" font-family="Helvetica,sans-Serif" font-size="8.00">French active c. 1540–1550s</text>
+</g>
+<!-- Jérôme Baullery&#45;&gt;Michel Rochetel -->
+<g id="edge22" class="edge">
+<title>Jérôme Baullery-&gt;Michel Rochetel</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1188.3C64.93,-1195.68 64.93,-1204.48 64.93,-1212.75"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1222.68 60.43,-1212.68 64.93,-1218.9 64.93,-1212.68 64.93,-1212.68 64.93,-1212.68 64.93,-1218.9 69.43,-1212.68 64.93,-1222.68"/>
+</g>
+<!-- Francesco Primaticcio -->
+<g id="node23" class="node">
+<title>Francesco Primaticcio</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="112.28,-1332 17.59,-1332 17.59,-1296 112.28,-1296 112.28,-1332"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1316.4" font-family="Helvetica,sans-Serif" font-size="8.00">Francesco Primaticcio</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1306.8" font-family="Helvetica,sans-Serif" font-size="8.00">Italian 1504–1570</text>
+</g>
+<!-- Michel Rochetel&#45;&gt;Francesco Primaticcio -->
+<g id="edge23" class="edge">
+<title>Michel Rochetel-&gt;Francesco Primaticcio</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1260.3C64.93,-1267.38 64.93,-1275.76 64.93,-1283.73"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1293.7 60.43,-1283.7 64.93,-1289.92 64.93,-1283.7 64.93,-1283.7 64.93,-1283.7 64.93,-1289.92 69.43,-1283.7 64.93,-1293.7"/>
+</g>
+<!-- Giulio Romano -->
+<g id="node24" class="node">
+<title>Giulio Romano</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="110.07,-1404 19.79,-1404 19.79,-1368 110.07,-1368 110.07,-1404"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1388.4" font-family="Helvetica,sans-Serif" font-size="8.00">Giulio Romano</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1378.8" font-family="Helvetica,sans-Serif" font-size="8.00">Italian c. 1499–1546</text>
+</g>
+<!-- Francesco Primaticcio&#45;&gt;Giulio Romano -->
+<g id="edge24" class="edge">
+<title>Francesco Primaticcio-&gt;Giulio Romano</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1333.39C64.93,-1340.28 64.93,-1348.28 64.93,-1355.9"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1365.75 60.43,-1355.75 64.93,-1361.97 64.93,-1355.75 64.93,-1355.75 64.93,-1355.75 64.93,-1361.97 69.43,-1355.75 64.93,-1365.75"/>
+</g>
+<!-- Raphael -->
+<g id="node25" class="node">
+<title>Raphael</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="105.85,-1476 24.02,-1476 24.02,-1440 105.85,-1440 105.85,-1476"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1460.4" font-family="Helvetica,sans-Serif" font-size="8.00">Raphael</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1450.8" font-family="Helvetica,sans-Serif" font-size="8.00">Italian 1483–1520</text>
+</g>
+<!-- Giulio Romano&#45;&gt;Raphael -->
+<g id="edge25" class="edge">
+<title>Giulio Romano-&gt;Raphael</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1405.39C64.93,-1412.28 64.93,-1420.28 64.93,-1427.9"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1437.75 60.43,-1427.75 64.93,-1433.97 64.93,-1427.75 64.93,-1427.75 64.93,-1427.75 64.93,-1433.97 69.43,-1427.75 64.93,-1437.75"/>
+</g>
+<!-- Pietro Perugino -->
+<g id="node26" class="node">
+<title>Pietro Perugino</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="110.07,-1548 19.79,-1548 19.79,-1512 110.07,-1512 110.07,-1548"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1532.4" font-family="Helvetica,sans-Serif" font-size="8.00">Pietro Perugino</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1522.8" font-family="Helvetica,sans-Serif" font-size="8.00">Italian c. 1446–1523</text>
+</g>
+<!-- Raphael&#45;&gt;Pietro Perugino -->
+<g id="edge26" class="edge">
+<title>Raphael-&gt;Pietro Perugino</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1477.39C64.93,-1484.28 64.93,-1492.28 64.93,-1499.9"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1509.75 60.43,-1499.75 64.93,-1505.97 64.93,-1499.75 64.93,-1499.75 64.93,-1499.75 64.93,-1505.97 69.43,-1499.75 64.93,-1509.75"/>
+</g>
+<!-- Andrea del Verrocchio -->
+<g id="node27" class="node">
+<title>Andrea del Verrocchio</title>
+<polygon fill="lightblue" stroke="black" stroke-width="3" points="112.51,-1620 17.36,-1620 17.36,-1584 112.51,-1584 112.51,-1620"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1604.4" font-family="Helvetica,sans-Serif" font-size="8.00">Andrea del Verrocchio</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1594.8" font-family="Helvetica,sans-Serif" font-size="8.00">Italian c. 1435–1488</text>
+</g>
+<!-- Pietro Perugino&#45;&gt;Andrea del Verrocchio -->
+<g id="edge27" class="edge">
+<title>Pietro Perugino-&gt;Andrea del Verrocchio</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1549.39C64.93,-1556.28 64.93,-1564.28 64.93,-1571.9"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1581.75 60.43,-1571.75 64.93,-1577.97 64.93,-1571.75 64.93,-1571.75 64.93,-1571.75 64.93,-1577.97 69.43,-1571.75 64.93,-1581.75"/>
+</g>
+<!-- Giuliano Verrocchi -->
+<g id="node28" class="node">
+<title>Giuliano Verrocchi</title>
+<polygon fill="lightyellow" stroke="black" points="106.73,-1692 23.13,-1692 23.13,-1656 106.73,-1656 106.73,-1692"/>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1676.4" font-family="Helvetica,sans-Serif" font-size="8.00">Giuliano Verrocchi</text>
+<text xml:space="preserve" text-anchor="middle" x="64.93" y="-1666.8" font-family="Helvetica,sans-Serif" font-size="8.00">Italian 15th century</text>
+</g>
+<!-- Andrea del Verrocchio&#45;&gt;Giuliano Verrocchi -->
+<g id="edge28" class="edge">
+<title>Andrea del Verrocchio-&gt;Giuliano Verrocchi</title>
+<path fill="none" stroke="#7f7f7f" d="M64.93,-1621.39C64.93,-1628.58 64.93,-1636.98 64.93,-1644.89"/>
+<polygon fill="#7f7f7f" stroke="#7f7f7f" points="64.93,-1654.71 60.43,-1644.71 64.93,-1650.93 64.93,-1644.71 64.93,-1644.71 64.93,-1644.71 64.93,-1650.93 69.43,-1644.71 64.93,-1654.71"/>
+</g>
+</g>
+</svg>
